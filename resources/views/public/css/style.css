@@ -1,0 +1,93 @@
+body {
+    font-family: 'Khmer OS Battambang', sans-serif; /* ប្រើ Font ខ្មែរ */
+    background-color: #fce4ec; /* ពណ៌ផ្កាឈូកខ្ចី */
+}
+
+.main-background {
+    background-image: url('https://i.imgur.com/example-sakura-background.jpg'); /* រូបភាពផ្ទៃខាងក្រោយ Sakura */
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0;
+}
+
+.sakura-card {
+    background-color: rgba(255, 255, 255, 0.85); /* ផ្ទៃខាងក្នុងថ្លាបន្តិច */
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #f8bbd0; /* ពណ៌ Pink-lighten-2 */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #d81b60; /* ពណ៌ផ្កាឈូកចាស់ */
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* For Tables */
+.table {
+    border: 1px solid #f8bbd0;
+    border-radius: 10px;
+    overflow: hidden; /* ដើម្បីឱ្យ border-radius លេចចេញ */
+}
+.table thead th {
+    background-color: #f06292; /* ពណ៌ផ្កាឈូកស្រស់ */
+    color: white;
+    border-color: #f8bbd0;
+}
+.table tbody tr:nth-child(even) {
+    background-color: #fce4ec; /* ផ្ទៃពណ៌ផ្កាឈូកស្រាល */
+}
+.table tbody tr:hover {
+    background-color: #f8bbd0;
+}
+.table td, .table th {
+    border-color: #f8bbd0;
+    vertical-align: middle;
+}
+
+/* For Buttons */
+.btn-primary {
+    background-color: #f06292;
+    border-color: #f06292;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+.btn-primary:hover {
+    background-color: #d81b60;
+    border-color: #d81b60;
+}
+.btn-danger {
+    background-color: #ef5350;
+    border-color: #ef5350;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+.btn-danger:hover {
+    background-color: #d32f2f;
+    border-color: #d32f2f;
+}
+
+/* For Forms */
+.form-control {
+    border-radius: 8px;
+    border: 1px solid #f8bbd0;
+    padding: 10px 15px;
+}
+.form-control:focus {
+    border-color: #f06292;
+    box-shadow: 0 0 0 0.25rem rgba(240, 98, 146, 0.25);
+}
+
+/* Image preview in form */
+.img-thumbnail {
+    border: 1px solid #f8bbd0;
+    padding: 5px;
+    background-color: #fff;
+    border-radius: 8px;
+    max-width: 150px;
+    height: auto;
+    margin-top: 10px;
+}

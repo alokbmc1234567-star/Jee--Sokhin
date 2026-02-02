@@ -16,7 +16,7 @@ return new class extends Migration
         $table->string('name');         // ឈ្មោះទំនិញ (ខោអាវ, ស្បែកជើង)
         $table->string('category');     // ប្រភេទ
         $table->integer('qty');          // ចំនួនស្តុក
-        $table->decimal('price', 8, 2); // តម្លៃ
+        $table->decimal('price', 15,0); // តម្លៃ
         $table->string('image')->nullable(); // រូបថត
         $table->timestamps();
     });
